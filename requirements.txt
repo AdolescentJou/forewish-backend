@@ -1,0 +1,46 @@
+# FastAPI 框架（升级以兼容 mcp 和新版 langchain）
+# mcp 依赖 starlette>=0.27，而新版 starlette 需要 fastapi>=0.130.0
+# mcp 依赖 pydantic>=2.11.0（使用了 host_required 等新特性）
+fastapi>=0.130.0
+uvicorn[standard]>=0.32.0
+pydantic>=2.11.0
+pydantic-settings>=2.6.0
+
+# LangChain 和 LangGraph（版本兼容配置）
+# 不固定 langchain-core 版本，让 pip 自动解决依赖
+langgraph==1.0.5
+langgraph-checkpoint==3.0.1
+langchain>=1.2.0
+langchain-openai>=1.1.7
+langsmith>=0.6.0
+
+# 数据库和缓存
+redis==5.2.1
+sqlalchemy[asyncio]==2.0.36
+aiomysql==0.2.0
+pymysql==1.1.1
+
+# MCP（Model Context Protocol）
+# mcp[cli] 包含 Server 框架（FastMCP）和 Client SDK
+mcp[cli]>=1.6.0
+
+# RAG 相关
+chromadb>=0.5.0
+pdfplumber>=0.11.0
+python-docx>=1.1.0
+beautifulsoup4>=4.12.0
+langchain-text-splitters>=0.3.0
+openai>=1.40.0
+
+# 工具库
+python-dotenv==1.0.0
+httpx==0.28.1
+python-multipart==0.0.20
+
+# 日志和监控
+loguru==0.7.3
+
+# 测试
+pytest==8.3.0
+pytest-asyncio==0.24.0
+

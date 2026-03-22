@@ -1,0 +1,10 @@
+{
+    "mcpServers": {
+        "easyexam-tools": {
+            "command": "python",
+            "args": ["app/mcp/search_server.py"],
+            "env": {},
+            "type": "local"
+        }
+    }
+}
